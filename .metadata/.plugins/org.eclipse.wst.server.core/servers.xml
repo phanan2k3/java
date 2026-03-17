@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<servers>
+  <server auto-publish-setting="2" auto-publish-time="1" configuration-id="/Servers/Tomcat v9.0 Server at localhost-config" deployDir="wtpwebapps" hostname="localhost" id="Tomcat v9.0 Server at localhost" name="Tomcat v9.0 Server at localhost" runtime-id="Apache Tomcat v9.0" server-type="org.eclipse.jst.server.tomcat.90" server-type-id="org.eclipse.jst.server.tomcat.90" start-timeout="45" stop-timeout="15" testEnvironment="true" timestamp="16">
+    <list key="modules" value0="fpt_sinhvien::org.eclipse.jst.jee.server:fpt_sinhvien::jst.web::3.1" value1="fpt_khachhang::org.eclipse.jst.jee.server:fpt_khachhang::jst.web::3.1" value2="Ebook-App::org.eclipse.jst.j2ee.server:Ebook-App::jst.web::2.3" value3="javaweb_shop::org.eclipse.jst.jee.server:javaweb_shop::jst.web::4.0"/>
+  </server>
+  <server auto-publish-setting="2" auto-publish-time="1" configuration-id="/Servers/apache-tomcat-10.1.8 at localhost-config" deployDir="wtpwebapps" hostname="localhost" id="apache-tomcat-10.1.8 at localhost" name="apache-tomcat-10.1.8 at localhost" runtime-id="apache-tomcat-10.1.8" server-type="org.eclipse.jst.server.tomcat.101" server-type-id="org.eclipse.jst.server.tomcat.101" start-timeout="60" stop-timeout="15" testEnvironment="true" timestamp="9">
+    <list key="modules" value0="fpt_khachhang::org.eclipse.jst.jee.server:fpt_khachhang::jst.web::3.1" value1="fpt_sinhvien::org.eclipse.jst.jee.server:fpt_sinhvien::jst.web::3.1" value2="javaweb_shop::org.eclipse.jst.jee.server:javaweb_shop::jst.web::4.0"/>
+  </server>
+</servers>

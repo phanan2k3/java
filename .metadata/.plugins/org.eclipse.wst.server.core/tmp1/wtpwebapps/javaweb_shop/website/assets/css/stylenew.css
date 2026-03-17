@@ -1,0 +1,14 @@
+@charset "UTF-8";
+
+.default-form-box label span {
+	color: red;
+	font-size: 16px;
+}
+
+.red {
+	color: red;
+
+}
+.no-wrap {
+        white-space: nowrap;
+    }

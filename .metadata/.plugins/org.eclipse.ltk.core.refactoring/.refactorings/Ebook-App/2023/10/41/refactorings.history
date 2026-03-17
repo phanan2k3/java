@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;Ebook-App/src/main/webapp/all_component/style.css&apos; to &apos;sheetstyle.css&apos;" description="Rename resource &apos;style.css&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/all_component/style.css" name="sheetstyle.css" stamp="1697159554887" updateReferences="true"/>
+</session>

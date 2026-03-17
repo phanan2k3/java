@@ -1,0 +1,11 @@
+127.0.0.1 - - [30/Dec/2023:09:05:04 +0700] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [30/Dec/2023:09:05:05 +0700] "GET /fpt_sinhvien/index.jsp HTTP/1.1" 200 6232
+0:0:0:0:0:0:0:1 - - [30/Dec/2023:09:05:05 +0700] "GET /fpt_sinhvien/assets/style.cs HTTP/1.1" 404 709
+0:0:0:0:0:0:0:1 - - [30/Dec/2023:09:05:05 +0700] "GET /fpt_sinhvien/bootstrap/js/bootstrap.bundle.min.js HTTP/1.1" 200 80420
+0:0:0:0:0:0:0:1 - - [30/Dec/2023:09:05:05 +0700] "GET /fpt_sinhvien/bootstrap/css/bootstrap.min.css HTTP/1.1" 200 194901
+0:0:0:0:0:0:0:1 - - [30/Dec/2023:09:05:06 +0700] "GET /favicon.ico HTTP/1.1" 404 684
+0:0:0:0:0:0:0:1 - - [30/Dec/2023:09:05:22 +0700] "GET /fpt_sinhvien/list.jsp HTTP/1.1" 200 3632
+0:0:0:0:0:0:0:1 - - [30/Dec/2023:09:05:22 +0700] "GET /fpt_sinhvien/fontawesome/css/all.css HTTP/1.1" 200 140292
+0:0:0:0:0:0:0:1 - - [30/Dec/2023:09:05:22 +0700] "GET /fpt_sinhvien/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 150020
+0:0:0:0:0:0:0:1 - - [30/Dec/2023:09:05:26 +0700] "GET /fpt_sinhvien/list.jsp HTTP/1.1" 200 3632
+0:0:0:0:0:0:0:1 - - [30/Dec/2023:09:05:28 +0700] "GET /fpt_sinhvien/list.jsp HTTP/1.1" 200 3632

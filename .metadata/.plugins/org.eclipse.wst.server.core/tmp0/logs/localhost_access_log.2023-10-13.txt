@@ -1,0 +1,7 @@
+127.0.0.1 - - [13/Oct/2023:08:10:35 +0700] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [13/Oct/2023:08:10:36 +0700] "GET /Ebook-App/index.jsp HTTP/1.1" 200 3061
+0:0:0:0:0:0:0:1 - - [13/Oct/2023:08:10:37 +0700] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [13/Oct/2023:08:11:05 +0700] "GET /Ebook-App/index.jsp HTTP/1.1" 200 3061
+0:0:0:0:0:0:0:1 - - [13/Oct/2023:08:11:05 +0700] "GET /Ebook-App/all_component/style.css HTTP/1.1" 200 152
+0:0:0:0:0:0:0:1 - - [13/Oct/2023:08:13:17 +0700] "GET /Ebook-App/index.jsp HTTP/1.1" 200 3063
+0:0:0:0:0:0:0:1 - - [13/Oct/2023:08:13:17 +0700] "GET /Ebook-App/all_component/sheetstyle.css HTTP/1.1" 200 152
